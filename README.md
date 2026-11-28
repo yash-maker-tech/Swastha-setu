@@ -1,2 +1,2 @@
 # Swastha-setu
-A prototype for my startup idea 
+A prototype for our startup idea 
